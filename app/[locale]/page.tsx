@@ -6,7 +6,7 @@ import { Navbar } from "../_components/navbar";
 import { Reveal } from "../_components/motion";
 import { BookCallButton } from "../_components/book-call-modal";
 import { StatsStrip } from "../_components/stats-strip";
-import { OciCerts } from "../_components/oci-certs";
+import { Certs } from "../_components/certs";
 import { SpotlightCard } from "../_components/spotlight-card";
 import { BackToTop } from "../_components/back-to-top";
 import { TechIcon } from "../_components/tech-icon";
@@ -45,7 +45,7 @@ export default async function Home({
 
       <main className="mx-auto w-full max-w-6xl px-5 sm:px-8">
         <Hero />
-        <OciCerts />
+        <Certs />
         <FeaturedProjects />
         <Services />
         <Publications />

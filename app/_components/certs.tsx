@@ -16,6 +16,16 @@ const certs = [
     badge: "/badges/oci-architect-associate.png",
   },
   {
+    title: "Azure Administrator",
+    level: "Associate",
+    year: "2026",
+    badge: "/badges/azure-administrator-associate.png",
+    // Square 1:1 badge with no built-in padding, unlike the 2:1 OCI badges
+    // which carry generous whitespace. Inset it so all badges read at a
+    // comparable visual size in the grid.
+    inset: true,
+  },
+  {
     title: "OCI AI Foundations",
     level: "Associate",
     year: "2025",
@@ -29,8 +39,8 @@ const certs = [
   },
 ];
 
-export function OciCerts() {
-  const t = useTranslations("oci");
+export function Certs() {
+  const t = useTranslations("certs");
   return (
     <section className="py-12 sm:py-16">
       <Reveal>
@@ -45,7 +55,7 @@ export function OciCerts() {
         </h2>
       </Reveal>
 
-      <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4">
+      <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-6 sm:grid-cols-3 lg:grid-cols-5">
         {certs.map((c, i) => (
           <Reveal
             key={c.title}
@@ -53,12 +63,16 @@ export function OciCerts() {
             className="group relative flex flex-col items-center overflow-hidden rounded-2xl border border-border-default bg-background p-4 text-center transition-all duration-300 hover:-translate-y-0.5 hover:border-border-strong hover:shadow-[0_0_0_1px_rgba(249,115,22,0.15),0_18px_50px_-20px_rgba(249,115,22,0.3)]"
           >
             {/* Badge image — fills the card width */}
-            <div className="relative w-full aspect-square">
+            <div
+              className={`relative w-full aspect-square ${
+                c.inset ? "p-[18%]" : ""
+              }`}
+            >
               <Image
                 src={c.badge}
                 alt={`${c.title} ${c.level} badge`}
                 fill
-                sizes="(max-width: 640px) 45vw, (max-width: 1024px) 22vw, 15vw"
+                sizes="(max-width: 640px) 45vw, (max-width: 1024px) 30vw, 18vw"
                 className="object-contain transition-transform duration-300 group-hover:scale-105"
                 loading={i < 2 ? "eager" : "lazy"}
                 fetchPriority={i === 0 ? "high" : "auto"}

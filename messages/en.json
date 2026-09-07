@@ -31,9 +31,9 @@
     "papers": "Published Papers",
     "remote": "Remote-ready"
   },
-  "oci": {
+  "certs": {
     "eyebrow": "Credentials",
-    "title": "Oracle Cloud Infrastructure certified."
+    "title": "Certified cloud infrastructure engineer."
   },
   "services": {
     "eyebrow": "Services",

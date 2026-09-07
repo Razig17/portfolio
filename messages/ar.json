@@ -31,9 +31,9 @@
     "papers": "أبحاث منشورة",
     "remote": "متاح لفرق السعودية والخليج"
   },
-  "oci": {
+  "certs": {
     "eyebrow": "الاعتمادات",
-    "title": "حاصل على شهادات Oracle Cloud Infrastructure (OCI)."
+    "title": "مهندس بنية تحتية سحابية معتمد."
   },
   "services": {
     "eyebrow": "ما أقدّمه",
